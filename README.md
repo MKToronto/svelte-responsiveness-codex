@@ -1,5 +1,7 @@
 # Svelte Responsiveness Codex
 
+Responsive navigation and background refresh for Svelte 5 and SvelteKit.
+
 A Codex plugin for Svelte apps that feel slow when you switch views, press Back, or reopen a dashboard panel. The skill shows how to restore the last useful view immediately while requests update it in the background.
 
 Use it alongside the official Svelte skills. The official tooling covers Svelte and SvelteKit APIs, compiler diagnostics, and reactivity. This plugin focuses on the architecture of a fast return, from state ownership and browser history to refreshing only the data that changed. [Official Svelte AI tooling](https://svelte.dev/docs/ai/overview)
