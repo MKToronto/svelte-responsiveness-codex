@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "svelte-responsiveness",
+  "version": "0.1.0",
+  "description": "Keep Svelte navigation responsive with retained state and background revalidation.",
+  "keywords": ["svelte", "sveltekit", "performance", "navigation"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Svelte Responsiveness",
+        "shortDescription": "Keep Svelte navigation responsive",
+        "longDescription": "Audit and improve slow tab changes, browser Back, and returning to Svelte dashboards. Restore the last useful state first, then revalidate in the background.",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Trace why returning to this Svelte view feels slow.",
+          "Make this dashboard show its last known state while it refreshes."
+        ]
+      }
+    }
+  }
+}

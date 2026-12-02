@@ -1,0 +1,20 @@
+{
+  "name": "svelte-responsiveness-local",
+  "interface": {
+    "displayName": "Svelte Responsiveness"
+  },
+  "plugins": [
+    {
+      "name": "svelte-responsiveness",
+      "source": {
+        "source": "local",
+        "path": "./plugins/svelte-responsiveness"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
