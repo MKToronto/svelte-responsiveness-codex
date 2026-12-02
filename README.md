@@ -37,3 +37,5 @@ The repository includes a local marketplace and a skills-only plugin. [Codex plu
 - Whether hidden views can pause their own refresh work while active backend jobs continue.
 
 [Read the skill](plugins/svelte-responsiveness/skills/svelte-responsiveness/SKILL.md) or see its [implementation patterns](plugins/svelte-responsiveness/skills/svelte-responsiveness/references/patterns.md).
+
+Looking for the [Claude Code edition](https://github.com/MKToronto/svelte-responsiveness-claude)?
