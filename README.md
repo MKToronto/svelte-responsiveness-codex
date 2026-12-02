@@ -1,4 +1,4 @@
-# Svelte Responsiveness
+# Svelte Responsiveness Codex
 
 A Codex plugin for Svelte apps that feel slow when you switch views, press Back, or reopen a dashboard panel. The skill shows how to restore the last useful view immediately while requests update it in the background.
 

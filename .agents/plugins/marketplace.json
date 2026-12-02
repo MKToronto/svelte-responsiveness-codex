@@ -1,7 +1,7 @@
 {
   "name": "svelte-responsiveness-local",
   "interface": {
-    "displayName": "Svelte Responsiveness"
+    "displayName": "Svelte Responsiveness Codex"
   },
   "plugins": [
     {

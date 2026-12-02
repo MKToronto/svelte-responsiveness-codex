@@ -7,7 +7,7 @@
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Svelte Responsiveness",
+        "displayName": "Svelte Responsiveness Codex",
         "shortDescription": "Keep Svelte navigation responsive",
         "longDescription": "Audit and improve slow tab changes, browser Back, and returning to Svelte dashboards. Restore the last useful state first, then revalidate in the background.",
         "category": "Productivity",
