@@ -8,6 +8,12 @@ Use it alongside the official Svelte skills. The official tooling covers Svelte 
 
 For example, a results page can keep its rows, filters, and selection in an existing Svelte store or in Svelte 5 shared state. When someone returns from a detail page, it shows the last successful results and refreshes them in the background.
 
+## Why I made this
+
+I was already using the official Svelte skills on a dashboard, and switching tabs or pressing Back still felt slow. I went back to some of my earlier Svelte projects to see what made them feel quicker. They kept the last view’s state in memory, so I could return to it immediately while the app refreshed its data in the background.
+
+I made this skill to share that approach and help you apply it to your own Svelte app.
+
 ## Install in Codex
 
 From the repository root, using a Codex CLI with plugin commands installed, run the following.
